@@ -1,9 +1,13 @@
 # 40 AI Prompts for Small Service Businesses
 
+<p align="center">
+  <a href="https://payhip.com/b/KRhQz"><img src="https://img.shields.io/badge/Get%20the%20pack-%2412%20on%20sale-f59e0b?style=for-the-badge" alt="Get the 40 AI Prompts pack for $12"></a>
+  <a href="https://payhip.com/b/Lh8E5"><img src="https://img.shields.io/badge/Best%20value-bundle%20%2435-2563eb?style=for-the-badge" alt="Best value: the $35 bundle"></a>
+</p>
+
 **Quotes, follow-ups, reviews, late payments — copy, paste, send.**
 
 > 🎁 **Bundle:** the [Quick-Start Swipe File bundle](https://payhip.com/b/Lh8E5) ($35) includes this full pack **plus** 15 real-world examples and fill-in templates.
-> **This pack on its own:** https://payhip.com/b/KRhQz — $12, instant download (on sale).
 
 Spend less time writing messages and more time doing the work. This pack contains 40 ready-to-use AI prompts written specifically for small service businesses: plumbers, electricians, cleaners, painters, gardeners, handymen, photographers, freelancers and similar trades.
 
@@ -42,4 +46,4 @@ https://payhip.com/HelooYiv/contact
 
 ---
 
-Made by [@jakubsurowiec312-commits](https://github.com/jakubsurowiec312-commits) · [Full store](https://payhip.com/HelooYiv)
+Made by [@jakubsurowiec312-commits](https://github.com/jakubsurowiec312-commits) · [Full store](https://payhip.com/HelooYiv) · [All products](https://jakubsurowiec312-commits.github.io/)
