@@ -2,8 +2,8 @@
 
 **Quotes, follow-ups, reviews, late payments — copy, paste, send.**
 
-> 🎁 **Best value:** the [Quick-Start Swipe File bundle](https://payhip.com/b/Lh8E5) ($20) includes this full pack **plus** 15 real-world examples and fill-in templates.
-> **Direct:** this pack on its own — https://payhip.com/b/KRhQz — $12, instant download (on sale).
+> 🎁 **Bundle:** the [Quick-Start Swipe File bundle](https://payhip.com/b/Lh8E5) ($35) includes this full pack **plus** 15 real-world examples and fill-in templates.
+> **This pack on its own:** https://payhip.com/b/KRhQz — $12, instant download (on sale).
 
 Spend less time writing messages and more time doing the work. This pack contains 40 ready-to-use AI prompts written specifically for small service businesses: plumbers, electricians, cleaners, painters, gardeners, handymen, photographers, freelancers and similar trades.
 
