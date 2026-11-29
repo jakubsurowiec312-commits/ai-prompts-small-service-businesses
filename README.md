@@ -2,11 +2,12 @@
 
 **Quotes, follow-ups, reviews, late payments — copy, paste, send.**
 
+> 🎁 **Best value:** the [Quick-Start Swipe File bundle](https://payhip.com/b/Lh8E5) ($20) includes this full pack **plus** 15 real-world examples and fill-in templates.
+> **Direct:** this pack on its own — https://payhip.com/b/KRhQz — $12, instant download (on sale).
+
 Spend less time writing messages and more time doing the work. This pack contains 40 ready-to-use AI prompts written specifically for small service businesses: plumbers, electricians, cleaners, painters, gardeners, handymen, photographers, freelancers and similar trades.
 
 Copy a prompt into ChatGPT, Claude or Gemini, fill in the `[brackets]`, and get a professional message in seconds.
-
-> **Get the pack:** https://payhip.com/b/KRhQz — $12, instant PDF download.
 
 This repository is the public product page. The prompt pack itself is the paid PDF sold on Payhip.
 
